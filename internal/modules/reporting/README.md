@@ -1,0 +1,1 @@
+# Reporting\nOwns read-oriented reports and dashboard queries.\n

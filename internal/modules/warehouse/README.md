@@ -1,0 +1,1 @@
+# Warehouse\nOwns warehouses, zones, bins and storage locations.\n

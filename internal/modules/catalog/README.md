@@ -1,0 +1,1 @@
+# Catalog\nOwns products, categories, attributes and published pricing.\n
