@@ -1,4 +1,4 @@
-# Smart Commerce & Logistics Platform — Gin starter
+# Smart Commerce & Logistics Platform
 
 A **modular monolith** starter: one Go API, one PostgreSQL database, Redis available for future caching/background jobs, and a React + TypeScript frontend to add later.
 
